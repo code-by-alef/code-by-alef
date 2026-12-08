@@ -55,4 +55,4 @@ Conhecimentos introdutórios em redes de computadores e APIs REST.
 
 ## Atividade no GitHub
 
-[Calendário de contribuições e histórico de atividade](https://github.com/code-by-alef?tab=overview)
+[Calendário de contribuições e histórico de atividade](https://github.com/code-by-alef#js-contribution-activity-description)
