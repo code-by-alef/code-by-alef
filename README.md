@@ -1,8 +1,10 @@
 # Alef Santos de Menezes
 
-**Estudante de Análise e Desenvolvimento de Sistemas · Aracaju, SE, Brasil**
+**Tecnólogo em Análise e Desenvolvimento de Sistemas · Aracaju, SE, Brasil**
 
-Desenvolvo aplicativos mobile, extensões de navegador e ferramentas de automação. Minha prática inclui persistência local, processamento de arquivos e publicação para Android. Também estudo análise e engenharia de dados.
+Busco minha primeira oportunidade profissional em TI, em uma vaga de trainee ou de nível júnior. Tenho interesse em desenvolvimento de software, especialmente back-end e aplicações mobile, e em análise de dados.
+
+Ainda não trabalhei profissionalmente na área de TI. Minha prática vem de projetos acadêmicos, pessoais e em equipe. Depois de concluir a graduação, continuei estudando e desenvolvendo projetos para aprimorar meus conhecimentos em programação e análise de dados.
 
 ## Projetos em destaque
 
@@ -13,6 +15,12 @@ Aplicativo mobile de finanças pessoais feito com React Native e Expo. Implement
 ### [DuoSync](https://github.com/code-by-alef/DuoSync)
 
 Extensão de navegador em JavaScript que sincroniza dois vídeos a partir de pontos escolhidos pelo usuário. Oferece sobreposição ajustável e controles independentes de volume.
+
+### [Rede Solidária de Doação](https://github.com/code-by-alef/RedeSolidariaJava) · Projeto acadêmico
+
+Sistema em Java para cadastrar doadores e beneficiários e acompanhar o estoque, os pedidos e as entregas. Trabalhei com validação de dados, persistência por serialização e geração de relatórios com a Stream API.
+
+## Outros projetos
 
 ### Mihon Backup Migrator · Projeto local
 
@@ -32,25 +40,14 @@ Mantenho um fluxo no GitHub Actions para compilar módulos em Kotlin com Gradle 
 
 ## Tecnologias e ferramentas
 
-**Linguagens de programação e consulta**\
-![Python](https://img.shields.io/badge/Python-244D78?style=flat-square&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-244D78?style=flat-square&logo=javascript&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-244D78?style=flat-square&logo=typescript&logoColor=white) ![SQL (em estudo)](https://img.shields.io/badge/SQL%20%28em%20estudo%29-244D78?style=flat-square)
-
-**Desenvolvimento de aplicações**\
-![React](https://img.shields.io/badge/React-513B80?style=flat-square&logo=react&logoColor=white) ![React Native](https://img.shields.io/badge/React%20Native-513B80?style=flat-square&logo=react&logoColor=white) ![Expo](https://img.shields.io/badge/Expo-513B80?style=flat-square&logo=expo&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-513B80?style=flat-square&logo=nodedotjs&logoColor=white)\
-Uso Node.js nas ferramentas de build e teste.
-
-**Dados e análise**\
-![Python](https://img.shields.io/badge/Python-244D78?style=flat-square&logo=python&logoColor=white) ![Excel (em estudo)](https://img.shields.io/badge/Excel%20%28em%20estudo%29-244D78?style=flat-square) ![SQL (em estudo)](https://img.shields.io/badge/SQL%20%28em%20estudo%29-244D78?style=flat-square)\
-Uso Python para processar arquivos, consultar catálogos e gerar relatórios.
-
-**Ferramentas e conhecimentos complementares**\
-![Git](https://img.shields.io/badge/Git-513B80?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-513B80?style=flat-square&logo=github&logoColor=white) ![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-513B80?style=flat-square) ![Android](https://img.shields.io/badge/Android-513B80?style=flat-square&logo=android&logoColor=white)\
-Conhecimentos introdutórios em redes de computadores e APIs REST.
+- **Aplicações** · JavaScript, React Native e Expo. No Financia App, trabalhei com AsyncStorage para salvar transações no dispositivo.
+- **Fundamentos** · Programação orientada a objetos em Java, Collections e Stream API no projeto acadêmico Rede Solidária de Doação.
+- **Ferramentas** · Git, GitHub, Visual Studio Code e Microsoft Excel.
 
 ## Formação e aprendizado contínuo
 
-- **Análise e Desenvolvimento de Sistemas** · Universidade Estácio de Sá · conclusão prevista para 2026.2.
-- **Excel Básico ao Intermediário** · Santander.
+- **Análise e Desenvolvimento de Sistemas** · Universidade Estácio de Sá · curso concluído em dezembro de 2026.
+- **Excel** · Santander Open Academy · 8 horas.
 - **Estudos em andamento** · Python, JavaScript, React, React Native e SQL.
 
 ## Atividade no GitHub
