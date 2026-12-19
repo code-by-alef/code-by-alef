@@ -1,10 +1,10 @@
 # Alef Santos de Menezes
 
-**Tecnólogo em Análise e Desenvolvimento de Sistemas · Aracaju, SE, Brasil**
+**Estudante de Análise e Desenvolvimento de Sistemas · Aracaju, SE, Brasil**
 
 Busco minha primeira oportunidade profissional em TI, em uma vaga de trainee ou de nível júnior. Tenho interesse em desenvolvimento de software, especialmente back-end e aplicações mobile, e em análise de dados.
 
-Ainda não trabalhei profissionalmente na área de TI. Minha prática vem de projetos acadêmicos, pessoais e em equipe. Depois de concluir a graduação, continuei estudando e desenvolvendo projetos para aprimorar meus conhecimentos em programação e análise de dados.
+Ainda não trabalhei profissionalmente na área de TI. Minha prática vem de projetos acadêmicos, pessoais e em equipe. Sigo estudando e desenvolvendo projetos para aprimorar meus conhecimentos em programação e análise de dados.
 
 ## Projetos em destaque
 
@@ -18,21 +18,13 @@ Extensão de navegador em JavaScript que sincroniza dois vídeos a partir de pon
 
 ### [Rede Solidária de Doação](https://github.com/code-by-alef/RedeSolidariaJava) · Projeto acadêmico
 
-Sistema em Java para cadastrar doadores e beneficiários e acompanhar o estoque, os pedidos e as entregas. Trabalhei com validação de dados, persistência por serialização e geração de relatórios com a Stream API.
+Projeto acadêmico de cadastro de doadores e beneficiários, controle de estoque e acompanhamento de pedidos e entregas.
 
 ## Outros projetos
 
 ### Mihon Backup Migrator · Projeto local
 
 Ferramenta em Python que lê backups do Mihon e do Usagi, identifica fontes indisponíveis e busca alternativas em catálogos. Permite selecionar os registros a migrar e gera relatórios com os resultados e as falhas da operação.
-
-### Caça-Preço · Em desenvolvimento
-
-Extensão em TypeScript e React que automatiza a pesquisa de produtos e reúne ofertas de lojas em um painel. O código normaliza preços e filtra resultados pela relevância para facilitar a comparação.
-
-### Game Tracker · Projeto local
-
-Aplicativo em React Native e Expo para acompanhar uma biblioteca de jogos. Usa AsyncStorage e permite registrar status, versão e data da última sessão, organizar categorias e tags e importar registros de arquivos de texto.
 
 ### Extensões para Mihon e Usagi
 
@@ -41,12 +33,13 @@ Mantenho um fluxo no GitHub Actions para compilar módulos em Kotlin com Gradle 
 ## Tecnologias e ferramentas
 
 - **Aplicações** · JavaScript, React Native e Expo. No Financia App, trabalhei com AsyncStorage para salvar transações no dispositivo.
-- **Fundamentos** · Programação orientada a objetos em Java, Collections e Stream API no projeto acadêmico Rede Solidária de Doação.
+- **Conhecimentos em desenvolvimento** · HTML5 e Python, além da prática em JavaScript nos projetos acima.
+- **Competências interpessoais** · Trabalho em equipe, comunicação, organização e resolução de problemas.
 - **Ferramentas** · Git, GitHub, Visual Studio Code e Microsoft Excel.
 
 ## Formação e aprendizado contínuo
 
-- **Análise e Desenvolvimento de Sistemas** · Universidade Estácio de Sá · curso concluído em dezembro de 2026.
+- **Análise e Desenvolvimento de Sistemas** · Universidade Estácio de Sá · atividades do curso encerradas em dezembro de 2026.
 - **Excel** · Santander Open Academy · 8 horas.
 - **Estudos em andamento** · Python, JavaScript, React, React Native e SQL.
 
